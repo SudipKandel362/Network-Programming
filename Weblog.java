@@ -21,7 +21,7 @@ String filename = input.nextLine();
  InetAddress address = InetAddress.getByName(ip);
  System.out.println(address.getHostName() + theRest);
  } catch (UnknownHostException ex) {
- System.err.println(entry);
+ System.err.println(entry);// couldn't resolve it
  }
  }
  } catch (IOException ex) {
